@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+boofuzz
+requests
+ollama
+psutil
+netifaces
+scapy
+pydantic
